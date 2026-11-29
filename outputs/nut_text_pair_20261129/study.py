@@ -96,8 +96,9 @@ def register():
             task.pop(name, None)
         physical.pop('launch', None)
         config_records.append(physical)
-        cases.append({**fingerprint(TASK, layout), 'case_id':case, 'seed':seed, 'layout_kind':kind,
-                      'native_task_id':TASK, 'arms':list(ARMS), 'budget':BUDGET,
+        scene = fingerprint(TASK, layout)
+        cases.append({**scene, 'case_id':case, 'seed':seed, 'layout_kind':kind,
+                      'native_task_id':scene['native_experiment_id'], 'arms':list(ARMS), 'budget':BUDGET,
                       'pairs_per_geometry':1})
     if len({case['initial_scene_sha256'] for case in cases}) != 2 or config_records[0] != config_records[1]:
         diff = [key for key in config_records[0].keys() | config_records[1].keys()
