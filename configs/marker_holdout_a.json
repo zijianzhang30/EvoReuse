@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "l2_01_holdout_a",
+  "task_id": "L2-01",
+  "base_runtime_sha256": "0cb24c0c22527f4d516cdbda5e14ad53731af8f2774c1019f0232a0f3ac8f792",
+  "description": "Prospective L2-01 layout perturbation. Rotate the marker and support box together by 15 degrees about the support centre, then translate them 20 mm in world X and -15 mm in world Y.",
+  "operations": [
+    {
+      "roots": ["/World/L2/marker", "/World/L2/support_box"],
+      "pivot_world_m": [0.12335897255463212, 1.1239380739288918, 0.88],
+      "yaw_deg": 15,
+      "translation_world_m": [0.02, -0.015, 0]
+    }
+  ]
+}
