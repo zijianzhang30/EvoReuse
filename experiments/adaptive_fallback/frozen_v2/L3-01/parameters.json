@@ -1,0 +1,46 @@
+{
+  "cap_height_m": [
+    0.12,
+    0.215
+  ],
+  "candidate_margin": 0.085,
+  "open_fraction": 0.86,
+  "transit_fraction": 0.55,
+  "transit_clearance_m": 0.085,
+  "hover_clearance_m": [
+    0.05,
+    0.043,
+    0.039
+  ],
+  "hover_pitch_deg": [
+    55,
+    62,
+    65
+  ],
+  "hover_offset_deg": [
+    21,
+    28,
+    24
+  ],
+  "capture_height_m": [
+    0.0015,
+    0.0023,
+    0.003,
+    0.002
+  ],
+  "capture_pitch_deg": [
+    65,
+    65,
+    59,
+    68
+  ],
+  "capture_offset_deg": [
+    47,
+    25,
+    42,
+    29
+  ],
+  "prepare_calls": 10,
+  "prepare_decisions": 13,
+  "prepare_seconds": 300
+}

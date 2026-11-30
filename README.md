@@ -31,5 +31,6 @@ PYTHONPATH=".:/path/to/PyRUA-Lean/src" PYTHONDONTWRITEBYTECODE=1 python3 -m unit
 - `python -m EvoReuse.experiments.study` 登记新的配对试验。`python -m EvoReuse.experiments.launch` 启动已登记的回合。`experiments/report.py` 汇总有效轮、原生成功、模型请求与覆盖。
 - `experiments/text_pilot.py` 驱动已有的多任务文本对照。两任务收窄实验的调度记录保存在 `outputs/text_skill_pilot_two_tasks_20261129/dispatch.py`。
 - `outputs/nut_text_pair_20261129/study.py` 与同目录的 `entrypoint/` 保留 L3-02 配对实验入口。执行依赖登记计划、筛选后的文本和冻结卡库，由实验归档提供。两臂均使用 V0，同一布局的 B 组在 Prompt 中增加固定文本。
+- [自适应切换复测](experiments/adaptive_fallback/README.md) 保存 L2-02 抽书和 L3-01 拧瓶盖的冻结 v2 程序、接管入口与归档审计代码。
 
 公开来源使用各自的许可。上游代码与实验依赖由使用者按相应许可证取得。
