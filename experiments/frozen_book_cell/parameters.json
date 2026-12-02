@@ -1,0 +1,105 @@
+{
+  "paper_rgb": [
+    120,
+    48
+  ],
+  "box_cluster": [
+    0.23,
+    0.24,
+    0.095
+  ],
+  "scene_xy": [
+    0.3,
+    0.36
+  ],
+  "cover_above_box": [
+    0.007,
+    0.087
+  ],
+  "cover_gap": [
+    0.012,
+    0.032
+  ],
+  "cover_slope_limit": 0.24,
+  "plane_bin": 0.002,
+  "plane_band": 0.0021,
+  "edge_slice": 0.0025,
+  "rear_strip": 0.016,
+  "heading_bias": -0.039,
+  "pitch_bias": [
+    -0.004,
+    0.0
+  ],
+  "right_grasp": [
+    0.018,
+    0.006,
+    0.013
+  ],
+  "left_grasp": [
+    -0.0085,
+    0.0065,
+    0.0111
+  ],
+  "right_standoff": [
+    0.051,
+    0.001,
+    0.0137
+  ],
+  "left_standoff": [
+    0.0385,
+    0.001,
+    0.02425
+  ],
+  "right_near": [
+    0.02,
+    0.0,
+    -0.00025
+  ],
+  "left_near": [
+    0.0165,
+    0.0,
+    -0.00015
+  ],
+  "open_command": 0.52,
+  "open_min": 0.43,
+  "contact_opening": [
+    0.15,
+    0.45
+  ],
+  "left_pull": [
+    0.017,
+    0.037,
+    0.059,
+    0.079
+  ],
+  "right_turn": [
+    -10.0,
+    0.004
+  ],
+  "wrist_patch": [
+    0.028,
+    0.055
+  ],
+  "differential_shift_min": 0.012,
+  "resume_opening": [
+    0.24,
+    0.35
+  ],
+  "resume_yaw_match": 0.058,
+  "resume_right_edge": [
+    -0.035,
+    -0.007
+  ],
+  "resume_left_edge": [
+    -0.003,
+    0.024
+  ],
+  "resume_rear_edge": [
+    0.005,
+    0.032
+  ],
+  "resume_spread": [
+    0.3,
+    0.46
+  ]
+}
